@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #fcfafb; /* Un bianco sporco leggerissimo verso il rosa */
+  color: #4A4E59; /* Grigio Ardesia per il testo */
+}
+
+/* Rimuove l'evidenziazione blu al tocco su mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #fcfafb; /* Un bianco sporco leggerissimo verso il rosa */
+  color: #4A4E59; /* Grigio Ardesia per il testo */
+}
+
+/* Rimuove l'evidenziazione blu al tocco su mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
